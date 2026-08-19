@@ -16,6 +16,13 @@ body {
 
     color: #172a45;
 
+    /*
+    color: red;
+    color: #ff8904;
+    color: rgb(255, 137, 4);
+    color: rgba(255,137,4,0.5);
+    */
+
     line-height: 1.6;
 
 }
@@ -51,5 +58,19 @@ nav a {
 nav a:hover {
 
     color: #ff8904;          /* muda para laranja ao passar o mouse */
+
+}
+
+article {
+
+    padding: 20px;
+
+    background-color: white;
+
+    margin: 20px auto;
+
+    max-width: 800px;
+
+    box-shadow: 0 0px 10px rgba(0, 0, 0, 0.1);
 
 }
